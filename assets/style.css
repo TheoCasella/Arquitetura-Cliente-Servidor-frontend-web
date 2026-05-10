@@ -1,0 +1,45 @@
+/* Fundo da página */
+.stApp {
+    background-color: #f8f9fa;
+}
+
+/* Estilização dos Cards de Livro */
+div.stVerticalBlock > div[style*="flex-direction: column"] > div > div {
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-bottom: 15px;
+    border: 1px solid #e0e0e0;
+}
+
+/* Título do Livro */
+h3 {
+    color: #2c3e50;
+    margin-bottom: 0px;
+}
+
+/* Texto do Autor */
+p {
+    color: #7f8c8d;
+}
+
+/* Botão de Favorito (ajuste para parecer um ícone) */
+button[kind="secondary"] {
+    border: none;
+    background: transparent;
+    font-size: 24px;
+    transition: transform 0.2s;
+}
+
+button[kind="secondary"]:hover {
+    transform: scale(1.2);
+    background: transparent;
+    color: red;
+}
+
+/* Barra de pesquisa personalizada */
+.stTextInput input {
+    border-radius: 20px;
+    border: 1px solid #dcdde1;
+}
